@@ -1,0 +1,16 @@
+﻿answer_group,source_quality_issues,records
+concrete_answer,none,8095
+concrete_answer,problem,1230
+concrete_answer,problem|reference_solution,153
+concrete_answer,reference_solution,641
+missing_answer,answer,87
+missing_answer,problem|answer,57
+missing_answer,problem|reference_solution|answer,14
+missing_answer,reference_solution|answer,54
+proof,none,2315
+proof,problem,349
+proof,problem|answer,1
+proof,problem|reference_solution,62
+proof,problem|reference_solution|answer,1
+proof,reference_solution,184
+proof,reference_solution|answer,1

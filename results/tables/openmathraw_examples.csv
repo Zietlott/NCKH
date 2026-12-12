@@ -1,0 +1,153 @@
+﻿record_id,problem,reference_excerpt,answer,source,generations,first_generation_excerpt
+1,"
+Problem 1. Find all prime numbers $p$ for which there exist positive integers $x, y$ and $z$ such that the number
+
+$$
+x^{p}+y^{p}+z^{p}-x-y-z
+$$
+
+is a product of exactly three distinct prime numbers.
+","
+Solution. Let $A=x^{p}+y^{p}+z^{p}-x-y-z$. For $p=2$, we take $x=y=4$ and $z=3$. Then $A=30=2 \cdot 3 \cdot 5$. For $p=3$ we can take $x=3$ and $y=2$ and $z=1$. Then again $A=30=2 \cdot 3 \cdot 5$. For $p=5$ we can take $x=2$ and $y=1$ and",proof,olympiads,2,"<think>
+Okay, so I need to find all prime numbers p where there exist positive integers x, y, z such that the expression x^p + y^p + z^p - x - y - z is a product of exactly three distinct prime numbers. Hmm, let me break this down step by step.
+
+First, since p is a prime number, possible values for p are 2, 3, 5, 7, etc. Maybe I should start by testing small primes like 2 and 3 first because they're simpler and might give me some pattern or rule.
+
+Let's start with p=2. Then the expression become"
+2,"
+Problem 2. Let $a, b$ be two distinct real numbers and let $c$ be a positive real number such that
+
+$$
+a^{4}-2019 a=b^{4}-2019 b=c .
+$$
+
+Prove that $-\sqrt{c}<a b<0$.
+","
+Solution. Firstly, we see that
+
+$$
+2019(a-b)=a^{4}-b^{4}=(a-b)(a+b)\left(a^{2}+b^{2}\right)
+$$
+
+Since $a \neq b$, we get $(a+b)\left(a^{2}+b^{2}\right)=2019$, so $a+b \neq 0$. Thus
+
+$$
+\begin{aligned}
+2 c & =a^{4}-2019 a+b^{4}-2019 b \\
+& ",proof,olympiads,2,"<think>
+Okay, so I need to prove that if two distinct real numbers a and b, and a positive real number c satisfy the equations a⁴ - 2019a = b⁴ - 2019b = c, then the product ab is between -√c and 0. Hmm, let me start by understanding what the problem is saying.
+
+First, both a and b are distinct real numbers, and c is positive. The equation given is a fourth-degree polynomial in terms of a and b, each set equal to c. So, both a and b are roots of the equation x⁴ - 2019x - c = 0. But since a and b "
+3,"
+Problem 3. Triangle $A B C$ is such that $A B<A C$. The perpendicular bisector of side $B C$ intersects lines $A B$ and $A C$ at points $P$ and $Q$, respectively. Let $H$ be the orthocentre of triangle $A B C$, and let $M$ and $N$ be the midpoints of segments $B C$ and $P Q$, respectively. Prove that lines $H M$ and $A N$ meet on the circumcircle of $A B C$.
+","
+Solution. We have
+
+$$
+\angle A P Q=\angle B P M=90^{\circ}-\angle M B P=90^{\circ}-\angle C B A=\angle H C B
+$$
+
+and
+
+$$
+\angle A Q P=\angle M Q C=90^{\circ}-\angle Q C M=90^{\circ}-\angle A C B=\angle C B H
+$$
+
+From these two equalities, ",proof,olympiads,2,"<think>
+Okay, so I need to prove that lines HM and AN meet on the circumcircle of triangle ABC. Let me start by understanding the problem step by step.
+
+First, we have triangle ABC with AB < AC. The perpendicular bisector of BC intersects AB at P and AC at Q. H is the orthocenter of ABC. M is the midpoint of BC, which makes sense since the perpendicular bisector of BC would pass through M. Then N is the midpoint of PQ. The goal is to show that HM and AN intersect on the circumcircle.
+
+Hmm. Let m"
+4,"
+Problem 4. A $5 \times 100$ table is divided into 500 unit square cells, where $n$ of them are coloured black and the rest are coloured white. Two unit square cells are called adjacent if they share a common side. Each of the unit square cells has at most two adjacent black unit square cells. Find the largest possible value of $n$.
+","
+Solution. If we colour all the cells along all edges of the board together with the entire middle row except the second and the last-but-one cell, the condition is satisfied and there are 302 black cells. The figure below exhibits this col",302,olympiads,2,"<think>
+Okay, so I need to figure out the maximum number of black cells, n, in a 5x100 grid where each black cell has at most two adjacent black cells. Hmm, let me start by understanding the problem better.
+
+First, the grid is 5 rows by 100 columns, which makes 500 cells total. Each cell can be black or white. The key constraint is that every black cell has at most two neighboring black cells. Neighbors are cells that share a common side, so each cell can have up to four neighbors (up, down, lef"
+5,"
+Problem 1. A trapezoid $A B C D(A B \| C D, A B>C D)$ is circumscribed. The incircle of the triangle $A B C$ touches the lines $A B$ and $A C$ at the points $M$ and $N$, respectively. Prove that the incenter of the trapezoid $A B C D$ lies on the line $M N$.
+
+![](https://cdn.mathpix.com/cropped/2024_06_05_bc5716af31e6d23d397cg-1.jpg?height=437&width=643&top_left_y=752&top_left_x=661)
+
+","## Solution.
+
+Version 1. Let $I$ be the incenter of triangle $A B C$ and $R$ be the common point of the lines $B I$ and $M N$. Since
+
+$$
+m(\widehat{A N M})=90^{\circ}-\frac{1}{2} m(\widehat{M A N}) \quad \text { and } \quad m(\widehat{B I C",proof,olympiads,2,"<think>
+Okay, let's see. I need to prove that the incenter of the trapezoid ABCD lies on the line MN, where M and N are the points where the incircle of triangle ABC touches AB and AC, respectively. Hmm, trapezoid is circumscribed, which means it's tangential, right? So, it has an incircle tangent to all four sides. Wait, but the problem mentions the incircle of triangle ABC. So, first, maybe I should recall some properties of tangential trapezoids and incircles in triangles.
+
+First, in a tangen"
+6,"
+Problem 2. Let $a, b$ and $c$ be positive real numbers. Prove that
+
+$$
+\frac{8}{(a+b)^{2}+4 a b c}+\frac{8}{(b+c)^{2}+4 a b c}+\frac{8}{(c+a)^{2}+4 a b c}+a^{2}+b^{2}+c^{2} \geq \frac{8}{a+3}+\frac{8}{b+3}+\frac{8}{c+3}
+$$
+","
+Solution. Since $2 a b \leq a^{2}+b^{2}$, it follows that $(a+b)^{2} \leq 2\left(a^{2}+b^{2}\right)$
+
+and $4 a b c \leq 2 c\left(a^{2}+b^{2}\right)$, for any positive reals $a, b, c$.
+
+Adding these inequalities, we find
+
+$$
+(a+b)^{2}+4 a b",proof,olympiads,2,"<think>
+Okay, let me try to tackle this inequality problem. Hmm, the problem states that for positive real numbers a, b, c, the following inequality holds:
+
+$$
+\frac{8}{(a+b)^{2}+4 a b c} + \frac{8}{(b+c)^{2}+4 a b c} + \frac{8}{(c+a)^{2}+4 a b c} + a^{2} + b^{2} + c^{2} \geq \frac{8}{a+3} + \frac{8}{b+3} + \frac{8}{c+3}
+$$
+
+Alright, so the left side has three fractions with denominators involving (a+b)^2 + 4abc, and similar terms for the other pairs, plus the sum of squares of a, b, c. The righ"
+7,"
+Problem 3. Find all the triples of integers $(a, b, c)$ such that the number
+
+$$
+N=\frac{(a-b)(b-c)(c-a)}{2}+2
+$$
+
+is a power of 2016 .
+
+(A power of 2016 is an integer of the form $2016^{n}$, where $n$ is a non-negative integer.)
+","
+Solution. Let $a, b, c$ be integers and $n$ be a positive integer such that
+
+$$
+(a-b)(b-c)(c-a)+4=2 \cdot 2016^{n}
+$$
+
+We set $a-b=-x, b-c=-y$ and we rewrite the equation as
+
+$$
+x y(x+y)+4=2 \cdot 2016^{n}
+$$
+
+If $n>0$, then the right hand","(,b,)=(k+2,k+1,k),k\in\mathbb{Z}",olympiads,2,"<think>
+Okay, so I need to find all integer triples (a, b, c) such that N, defined as [(a - b)(b - c)(c - a)/2] + 2, is a power of 2016. A power of 2016 means it can be written as 2016^n where n is a non-negative integer. Let me break this down step by step.
+
+First, let me understand the structure of N. It's given by [(a - b)(b - c)(c - a)/2] + 2. So the main part is the product of the differences between each pair of a, b, c, divided by 2, and then adding 2. The result should be equal to 2016^n"
+8,"
+Problem 2. Let $n$ three-digit numbers satisfy the following properties:
+
+(1) No number contains the digit 0 .
+
+(2) The sum of the digits of each number is 9 .
+
+(3) The units digits of any two numbers are different.
+
+(4) The tens digits of any two numbers are different.
+
+(5) The hundreds digits of any two numbers are different.
+
+Find the largest possible value of $n$.
+","
+Solution. Let $S$ denote the set of three-digit numbers that have digit sum equal to 9 and no digit equal to 0 . We will first find the cardinality of $S$. We start from the number 111 and each element of $S$ can be obtained from 111 by a ",5,olympiads,2,"<think>
+Okay, so I need to find the largest possible number of three-digit numbers, let's call this number n, that satisfy all the given conditions. Let me read the problem again and make sure I understand each part.
+
+First, the numbers are three-digit, and they have to meet five conditions. Let me list them again:
+
+1. No number contains the digit 0. So each digit—hundreds, tens, units—must be from 1 to 9.
+2. The sum of the digits of each number is 9. That means for any number, say, ABC (where A"

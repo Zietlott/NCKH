@@ -1,0 +1,11 @@
+﻿field,value,count
+generation_model,DeepSeek-R1,433
+generation_model,QwQ-32B,67
+problem_source,aops_c6_high_school_olympiads,254
+problem_source,aops_c4_high_school_math,129
+problem_source,aops_c7_college_math,83
+problem_source,MATH_training_set,25
+problem_source,aops_c5_contests_amp_programs,9
+problem_type,has_answer_extracted,279
+problem_type,no_answer_extracted,137
+problem_type,converted_proof,84

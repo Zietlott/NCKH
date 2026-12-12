@@ -1,0 +1,23 @@
+﻿field,value,count
+source,olympiads,13244
+problem_type,Algebra,4078
+problem_type,Geometry,3114
+problem_type,Number Theory,2024
+problem_type,Combinatorics,1740
+problem_type,Logic and Puzzles,1156
+problem_type,Inequalities,624
+problem_type,Other,431
+problem_type,Calculus,77
+question_type,math-word-problem,10885
+question_type,proof,2250
+question_type,MCQ,98
+question_type,other,11
+synthetic,False,13244
+problem_is_valid,Yes,11377
+problem_is_valid,Incomplete,1760
+problem_is_valid,More than one problem,61
+problem_is_valid,Not a problem,46
+solution_is_valid,Yes,12148
+solution_is_valid,Incomplete,681
+solution_is_valid,Problem not solved,414
+solution_is_valid,NaN,1

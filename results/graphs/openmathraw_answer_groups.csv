@@ -1,0 +1,4 @@
+﻿answer_group,records,distinct_problems,pilot_eligible_records,generations,math_verify_labeled,pilot_labeled_generations
+concrete_answer,10119,10114,7812,37279,32777,32765
+missing_answer,212,212,0,413,169,0
+proof,2913,2912,0,5460,0,0

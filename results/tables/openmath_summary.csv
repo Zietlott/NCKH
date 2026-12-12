@@ -1,0 +1,9 @@
+﻿metric,count
+records,500
+empty_cot,0
+empty_problem,0
+empty_expected_answer,0
+duplicate_cot_extra_records,0
+distinct_problems,500
+problems_with_multiple_solutions,0
+problems_with_multiple_distinct_cots,0
